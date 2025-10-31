@@ -8,7 +8,9 @@ import org.apache.commons.io.FileUtils; // Make sure to include Apache Commons I
 
 public class ScreenshotExample {
 
-    public static void main(String[] args) {
+    private static Object FileUtils;
+
+	public static void main(String[] args) {
         // Set up ChromeDriver path (adjust as needed)
         System.setProperty("webdriver.chrome.driver", "path/to/chromedriver.exe"); 
 
@@ -28,7 +30,8 @@ public class ScreenshotExample {
             File destFile = new File(destinationPath);
 
             // Copy the screenshot to the destination
-            FileUtils.copyFile(screenshotFile, destFile);
+            FileUtils.
+            copyFile(screenshotFile, destFile);
 
             System.out.println("Screenshot saved successfully at: " + destinationPath);
 

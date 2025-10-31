@@ -11,7 +11,9 @@ public class First_Prog {
 		driver.get("https://rahulshettyacademy.com/");
 		driver.manage().window().maximize();
 		System.out.println(driver.getTitle());
+		System.out.println("Git sucess");
 		driver.close();
+		
 		
 
 	}
